@@ -24,7 +24,7 @@
 . ../../slack-package.conf
 
 NAME=pcsc-lite
-VERSION=2.5.3
+VERSION=2.5.4
 ARCH=${ARCH:-i586}
 BUILD=${BUILD:-1}
 
